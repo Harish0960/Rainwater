@@ -1,0 +1,12 @@
+*{
+    margin: 2px;
+    padding: 2px;
+    box-sizing: border-box;
+}
+
+h1{
+    color: brown;
+}
+body{
+    background-color: rgb(239, 244, 244);
+}
